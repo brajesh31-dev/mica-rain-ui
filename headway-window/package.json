@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-rain-ui-headway-window",
+  "version": "1.0.0",
+  "description": "Filter seven simulated departures by minutes. The marked departures and count stay in sync.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-rain-ui.git",
+    "directory": "headway-window"
+  },
+  "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/headway-window/",
+  "exports": {
+    ".": "./headway-window.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "headway-window.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
