@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-rain-ui-direction-shutter",
+  "version": "1.0.0",
+  "description": "Select inbound or outbound through a drag-operated rain-glass partition.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-rain-ui.git",
+    "directory": "direction-shutter"
+  },
+  "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/direction-shutter/",
+  "exports": {
+    ".": "./direction-shutter.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "direction-shutter.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
