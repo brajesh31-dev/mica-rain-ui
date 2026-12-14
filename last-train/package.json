@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-rain-ui-last-train",
+  "version": "1.0.0",
+  "description": "Dim earlier example rows to keep only the final departure visible.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-rain-ui.git",
+    "directory": "last-train"
+  },
+  "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/last-train/",
+  "exports": {
+    ".": "./last-train.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "last-train.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
