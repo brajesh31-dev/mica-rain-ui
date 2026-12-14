@@ -1,0 +1,45 @@
+{
+  "name": "@brajesh31-dev/mica-rain-ui",
+  "version": "1.0.0",
+  "description": "Interactive rain-laminated controls for a compact travel dashboard",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-rain-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/",
+  "exports": {
+    ".": "./mica-rain-ui.js",
+    "./direction-shutter": "./direction-shutter/direction-shutter.js",
+    "./headway-window": "./headway-window/headway-window.js",
+    "./platform-scope": "./platform-scope/platform-scope.js",
+    "./last-train": "./last-train/last-train.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "files": [
+    "mica-rain-ui.js",
+    "LICENSE",
+    "README.md",
+    "direction-shutter/direction-shutter.js",
+    "headway-window/headway-window.js",
+    "platform-scope/platform-scope.js",
+    "last-train/last-train.js"
+  ]
+}
