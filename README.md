@@ -6,7 +6,17 @@ All example transit values are fictional. These controls do not fetch, represent
 
 ![Three real Chromium captures of the rain-glass shutter: inbound, traveling, and outbound](docs/visuals/shutter-study.png)
 
-[Interaction and accessibility guide](docs/INTERACTION.md) · [Local verification](docs/VERIFICATION.md)
+[Gallery](https://brajesh31-dev.github.io/mica-rain-ui/) · [Interaction and accessibility](docs/INTERACTION.md) · [Verification](docs/VERIFICATION.md)
+
+## Contents
+
+- [Controls](#controls)
+- [Preview locally](#preview-locally)
+- [Distribution](#distribution)
+- [Artwork and data notice](NOTICE)
+- [Release guide](RELEASE.md)
+
+## Controls
 
 | Control | Element | Use | Individual install after publication |
 | --- | --- | --- | --- |
@@ -39,6 +49,6 @@ Register custom elements on the client, not during server rendering. Controls ar
 
 ## Distribution
 
-This is a local source candidate. No GitHub release, Pages deployment, GitHub Packages version, or public npm package is claimed. Use `npm pack ./direction-shutter --ignore-scripts` from the root to produce an independent local pack for a browser app. The optional `@brajesh31-dev/mica-rain-ui` umbrella registers all four controls; its named subpaths register one at a time.
+The gallery and package install instructions are separate distribution channels. Check the published version before installing from an authenticated registry. Use `npm pack ./direction-shutter --ignore-scripts` from the root to produce an independent local archive for a browser app. The optional `@brajesh31-dev/mica-rain-ui` umbrella registers all four controls; its named subpaths register one at a time.
 
 Original code and artwork © 2026 Brajesh Kumar, [MIT](LICENSE).
