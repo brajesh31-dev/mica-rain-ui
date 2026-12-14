@@ -13,6 +13,7 @@ All example transit values are fictional. These controls do not fetch, represent
 - [Controls](#controls)
 - [Preview locally](#preview-locally)
 - [Distribution](#distribution)
+- [Architecture and flow](docs/ARCHITECTURE.md)
 - [Artwork and data notice](NOTICE)
 - [Release guide](RELEASE.md)
 
