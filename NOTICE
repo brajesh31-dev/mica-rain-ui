@@ -1,0 +1,6 @@
+Mica Rain UI
+Copyright (c) 2026 Brajesh Kumar
+
+The SVG and CSS art in the components and the included Chromium motion study are original to this project and distributed under its MIT license. The fictional schedules and station labels are examples, not third-party data.
+
+No font, icon, audio, image library or operator data is shipped with the components. Playwright is used for development verification, not as a runtime dependency.
