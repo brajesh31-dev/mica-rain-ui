@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-rain-ui-platform-scope",
+  "version": "1.0.0",
+  "description": "Toggle which of the three station lanes appears in the route map.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-rain-ui.git",
+    "directory": "platform-scope"
+  },
+  "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/platform-scope/",
+  "exports": {
+    ".": "./platform-scope.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "platform-scope.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
