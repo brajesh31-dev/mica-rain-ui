@@ -4,7 +4,7 @@ await rm('dist',{recursive:true,force:true});
 await mkdir('dist');
 for(const file of ['index.html','station.css','mica-rain-ui.js','LICENSE','llm.txt','llms.txt','ACCESSIBILITY.md','README.md','SECURITY.md','NOTICE','RELEASE.md','CHANGELOG.md'])await copyFile(file,'dist/'+file);
 await mkdir('dist/docs/visuals',{recursive:true});
-for(const file of ['INTERACTION.md','VERIFICATION.md','visuals/shutter-study.png'])await copyFile('docs/'+file,'dist/docs/'+file);
+for(const file of ['ARCHITECTURE.md','INTERACTION.md','VERIFICATION.md','visuals/shutter-study.png'])await copyFile('docs/'+file,'dist/docs/'+file);
 await writeFile('dist/.nojekyll','');
 const sha=process.env.GITHUB_SHA??null;
 if(sha!==null && !/^[0-9a-f]{40}$/.test(sha))throw new Error('Invalid GITHUB_SHA');
