@@ -1,0 +1,9 @@
+# Mica Rain UI
+
+Four compact control demos in a fictional night station.
+
+- [Direction Shutter](direction-shutter/README.md): Select inbound or outbound through a drag-operated rain-glass partition.
+- [Headway Window](headway-window/README.md): Filter seven simulated departures by minutes. The marked departures and count stay in sync.
+- [Platform Scope](platform-scope/README.md): Toggle which of the three station lanes appears in the route map.
+- [Last Train](last-train/README.md): Dim earlier example rows to keep only the final departure visible.
+- [Interaction](docs/INTERACTION.md)
