@@ -36,6 +36,7 @@
   "files": [
     "mica-rain-ui.js",
     "LICENSE",
+    "NOTICE",
     "README.md",
     "direction-shutter/direction-shutter.js",
     "headway-window/headway-window.js",
