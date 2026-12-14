@@ -1,0 +1,23 @@
+name: Control behavior or accessibility bug
+description: Reproduce a problem with the gallery or a standalone control.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: control
+    attributes:
+      label: Affected control
+      options:
+        - Direction Shutter
+        - Headway Window
+        - Platform Scope
+        - Last Train
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and observed result
+      description: Include the exact route, browser, input type, reduced-motion setting and expected result. Do not include real passenger data.
+    validations:
+      required: true
