@@ -23,7 +23,7 @@ All example transit values are fictional. These controls do not fetch, represent
 
 ## Controls
 
-| Control | Element | Use | Individual install after publication |
+| Control | Element | Use | Individual GitHub Packages install |
 | --- | --- | --- | --- |
 | [Direction Shutter](direction-shutter/README.md) | `<mica-direction-shutter>` | Select inbound or outbound through a drag-operated rain-glass partition. | `npm install @brajesh31-dev/mica-rain-ui-direction-shutter` |
 | [Headway Window](headway-window/README.md) | `<mica-headway-window>` | Filter seven simulated departures by minutes. The marked departures and count stay in sync. | `npm install @brajesh31-dev/mica-rain-ui-headway-window` |
@@ -54,6 +54,28 @@ Register custom elements on the client, not during server rendering. Controls ar
 
 ## Distribution
 
-The gallery and package install instructions are separate distribution channels. Check the published version before installing from an authenticated registry. Use `npm pack ./direction-shutter --ignore-scripts` from the root to produce an independent local archive for a browser app. The optional `@brajesh31-dev/mica-rain-ui` umbrella registers all four controls; its named subpaths register one at a time.
+| Channel | What you get |
+| --- | --- |
+| [GitHub Pages](https://brajesh31-dev.github.io/mica-rain-ui/) | Interactive gallery and four standalone demos, no registry setup. |
+| [GitHub Packages](https://github.com/brajesh31-dev/mica-rain-ui/packages) | The umbrella and four individual packages, all available at `1.0.0`. |
+| [GitHub Release v1.0.0](https://github.com/brajesh31-dev/mica-rain-ui/releases/tag/v1.0.0) | Five installable tarballs, a source ZIP and `SHA256SUMS` for verification. |
+
+These package names resolve on GitHub Packages, not through the public npm registry. In your application's `.npmrc`, map only this scope:
+
+~~~ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+~~~
+
+Authenticate using [GitHub’s npm registry instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry). Keep credentials outside committed files. Then install the umbrella or the individual control you need:
+
+~~~sh
+npm install @brajesh31-dev/mica-rain-ui@1.0.0
+# Or install just one instrument:
+npm install @brajesh31-dev/mica-rain-ui-direction-shutter@1.0.0
+~~~
+
+The umbrella root import registers all four instruments; a named subpath registers only its control. If you don't want to configure a registry, download a tarball from the release, compare its SHA-256 with `SHA256SUMS`, then pass its local path to `npm install`. To build an archive from your own checkout instead, use `npm pack ./direction-shutter --ignore-scripts` from the repository root.
+
+The demo uses fictional transit schedules, has no live operator integration, and targets client-side custom element registration. See the [interaction and accessibility guide](docs/INTERACTION.md) for the tested input modes and motion behavior.
 
 Original code and artwork © 2026 Brajesh Kumar, [MIT](LICENSE).
