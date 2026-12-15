@@ -1,5 +1,7 @@
 # Mica Rain UI
 
+[![Pages workflow](https://github.com/brajesh31-dev/mica-rain-ui/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/mica-rain-ui/actions/workflows/pages.yml) · [MIT license](LICENSE)
+
 **A night-station dashboard with four browser-native controls.** Rain-streaked laminate follows the direction shutter, a headway filter makes the next departures scannable, and a compact platform strip and final-train switch keep the board manageable.
 
 All example transit values are fictional. These controls do not fetch, represent, or claim live operator data. Original SVG/CSS artwork is built into each component; there are no runtime dependencies or third-party visual assets.
@@ -10,6 +12,8 @@ All example transit values are fictional. These controls do not fetch, represent
 
 ## Contents
 
+- [Host integration template and event reference](docs/INTEGRATION.md)
+- [Project checklist](docs/CHECKLIST.csv)
 - [Controls](#controls)
 - [Preview locally](#preview-locally)
 - [Distribution](#distribution)
